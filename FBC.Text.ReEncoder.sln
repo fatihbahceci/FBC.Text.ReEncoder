@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34212.112
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FBC.Text.ReEncoder", "FBC.Text.ReEncoder\FBC.Text.ReEncoder.csproj", "{A3CFE585-5A73-4690-98F7-B15E267389F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3CFE585-5A73-4690-98F7-B15E267389F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3CFE585-5A73-4690-98F7-B15E267389F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3CFE585-5A73-4690-98F7-B15E267389F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3CFE585-5A73-4690-98F7-B15E267389F6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {17C52A00-6374-4F9E-84A2-A36D39E8105D}
+	EndGlobalSection
+EndGlobal
